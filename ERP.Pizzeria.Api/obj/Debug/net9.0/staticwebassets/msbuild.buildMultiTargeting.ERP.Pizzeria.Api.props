@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\ERP.Pizzeria.Api.props" />
+</Project>
