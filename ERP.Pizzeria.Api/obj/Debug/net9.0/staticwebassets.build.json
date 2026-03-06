@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "9PCEUgRgT5R4s/qfIiYv3ziO1DrUlLIcxyED1ESEDBQ=",
+  "Source": "ERP.Pizzeria.Api",
+  "BasePath": "_content/ERP.Pizzeria.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
